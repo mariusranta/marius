@@ -5,9 +5,9 @@ const experience = [
     title: "Founder, Executive Director",
     subtitle: "Root Expo ry",
     href: "https://rootexpo.fi/",
-    skills: ["Sales", "Marketing", "Event production", "Leadership", "Teamwork", "Organizational skills"],
+    skills: ["Sales", "Marketing", "Event production", "Leadership", "Project Management", "Figma"],
     meta: "12/2024 — Present",
-    summary: "I founded an IT career fair in Turku. I defined our vision, mission, and strategy to connect IT talent with employment, built the team and its working culture, led fundraising and financial planning, and secured partnerships. I coordinated marketing, sales, and event production. Across two years, we attracted 2,000+ visitors and 30+ partners. In 2025, we had 1,000+ participants, 16 partners, 25 crew members, and an average participant rating of 4.6/5. In 2026, we more than doubled the number of partners to 34, making our event the largest in its category in Finland.",
+    summary: "I founded an IT career fair in Turku. I defined our vision, mission, and strategy to connect IT talent with employment, built the team and its working culture, led fundraising and financial planning, and secured partnerships. I coordinated marketing, sales, and event production. Across two years, we attracted 2,000+ visitors and 40+ partners. In 2025, we had 1,000+ participants, 16 partners, 25 crew members, and an average participant rating of 4.6/5. In 2026, we more than doubled the number of partners to 34, making our event the largest in its category in Finland.",
   },
   {
     title: "Drone Pilot",
