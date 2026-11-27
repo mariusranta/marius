@@ -1,0 +1,28 @@
+import { PageSection } from "../components/page-section";
+
+export const headings = [{ id: "video", title: "Project video" }];
+
+export const project = {
+  slug: "teekkarijayna",
+  title: "Teekkarijäynä",
+  summary: "An engineering student prank documented on video.",
+  thumbnail: "https://i.ytimg.com/vi/llgcnlyeeQ0/mqdefault.jpg",
+  thumbnailAlt: "Teekkarijäynä video thumbnail",
+  hideDetailThumbnail: true,
+};
+
+<PageSection section={headings[0]}>
+
+<iframe
+  className="mt-4 aspect-video w-full rounded-lg border border-white/15"
+  src="https://www.youtube-nocookie.com/embed/llgcnlyeeQ0"
+  title="Teekkarijäynä project video"
+  loading="lazy"
+  referrerPolicy="strict-origin-when-cross-origin"
+  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowFullScreen
+/>
+
+[Watch Teekkarijäynä on YouTube](https://www.youtube.com/watch?v=llgcnlyeeQ0)
+
+</PageSection>

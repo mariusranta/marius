@@ -1,0 +1,28 @@
+import { PageSection } from "../components/page-section";
+
+export const headings = [{ id: "aftermovie", title: "Aftermovie" }];
+
+export const project = {
+  slug: "root-expo",
+  title: "Root Expo",
+  summary: "An IT career fair in Turku that connects people in tech with employers.",
+  thumbnail: "https://i.ytimg.com/vi/BnAryzAH6ms/mqdefault.jpg",
+  thumbnailAlt: "Root Expo aftermovie thumbnail",
+  hideDetailThumbnail: true,
+};
+
+<PageSection section={headings[0]}>
+
+<iframe
+  className="mt-4 aspect-video w-full rounded-lg border border-white/15"
+  src="https://www.youtube-nocookie.com/embed/BnAryzAH6ms"
+  title="Root Expo aftermovie"
+  loading="lazy"
+  referrerPolicy="strict-origin-when-cross-origin"
+  allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+  allowFullScreen
+/>
+
+[Watch the Root Expo aftermovie on YouTube](https://www.youtube.com/watch?v=BnAryzAH6ms)
+
+</PageSection>
