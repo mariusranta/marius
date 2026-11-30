@@ -4,10 +4,10 @@ export function HomeBio() {
   return (
     <section id="bio" className="page-section text-left" tabIndex={-1} aria-labelledby="bio-title">
       <div className="home-bio-layout">
-        <h2 id="bio-title" className="mb-3 text-base font-bold uppercase lg:sr-only">About</h2>
+        <h2 id="bio-title" className="mb-3 text-base font-bold uppercase">About</h2>
         <Portrait />
         <p className="text-base leading-[26px] text-muted">
-          Hi! I’m Marius, an ICT student, project lead, and ultrarunner from Turku, Finland. I’m interested in industrial engineering, design, technology, and creating meaningful customer experiences. I have worked in student associations, international teams, customer service, production, and creative projects.
+          Hi! I’m Marius, an Information Technology student, drone pilot, project lead and ultrarunner from Turku, Finland. I combine hands-on experience in electronics, industrial drone maintenance and manufacturing with a background in military surveillance, software development and leadership. I enjoy building things, solving technical problems and taking responsibility. I’m particularly interested in defence technology, hardware and industrial engineering, and I want to contribute to the development and production of technology that makes a meaningful difference.
         </p>
       </div>
     </section>

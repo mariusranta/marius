@@ -3,8 +3,6 @@
 import type { FocusEvent, ReactNode } from "react";
 
 function keepFocusVisible(event: FocusEvent<HTMLElement>) {
-  if (!window.matchMedia("(max-width: 1023px)").matches) return;
-
   const target = event.target;
   const heading = target.closest(".page-section")?.querySelector(".section-title");
   if (!heading || heading === target) return;
