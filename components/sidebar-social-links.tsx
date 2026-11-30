@@ -8,7 +8,7 @@ const socialIcons = {
     />
   ),
   LinkedIn: (
-    <g transform="translate(1.75 1.75) scale(1.28125)" stroke="none">
+    <g transform="translate(2.5 2.5) scale(1.1875)" stroke="none">
       <path
         fill="currentColor"
         fillRule="evenodd"
@@ -16,7 +16,14 @@ const socialIcons = {
       />
     </g>
   ),
-  Email: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></>,
+  Email: (
+    <path
+      fill="currentColor"
+      stroke="none"
+      transform="translate(-1.2 -1.2) scale(1.1)"
+      d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
+    />
+  ),
 };
 
 type SocialName = keyof typeof socialIcons;
@@ -43,7 +50,7 @@ export function SidebarSocialLinks() {
       <nav aria-label="Social links" className="social-nav">
         {links.map(({ name, href }) => (
           <SiteLink key={name} href={href} aria-label={name}>
-            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+            <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
               {socialIcons[name]}
             </svg>
           </SiteLink>
@@ -52,3 +59,4 @@ export function SidebarSocialLinks() {
     </footer>
   );
 }
+

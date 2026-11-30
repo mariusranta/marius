@@ -24,7 +24,6 @@ body {
   color: var(--color-heading);
   font-family: var(--font-sans);
 }
-
 a:focus-visible, [tabindex="-1"]:focus-visible {
   outline: 2px solid var(--color-accent);
   outline-offset: 4px;
@@ -131,6 +130,7 @@ a:hover { color: var(--color-accent); }
 .social-nav a { min-width: 44px; justify-content: center; color: var(--color-muted); }
 .social-nav a:is(:hover, :focus-visible) { color: var(--color-accent); }
 
+.home-layout .portfolio-content { padding-block-start: 3.75rem; }
 .portfolio-content {
   display: flex;
   flex: 1;
@@ -326,3 +326,4 @@ a:hover { color: var(--color-accent); }
 .portfolio-footer { margin-block-start: auto; padding-block-start: 4rem; color: #8191a8; }
 .portfolio-footer a { color: #fff; }
 .portfolio-footer a:is(:hover, :focus-visible) { text-decoration: underline; }
+
